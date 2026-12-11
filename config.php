@@ -1,5 +1,7 @@
 <?php
 
+date_default_timezone_set('Europe/Bucharest');
+
 define('MYSQL_HOST', getenv('MYSQL_HOST') ?: 'localhost');
 define('MYSQL_DB', getenv('MYSQL_DB')   ?: 'edzesnaplo');
 define('MYSQL_USER', getenv('MYSQL_USER') ?: 'root');
